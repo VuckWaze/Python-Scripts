@@ -9,7 +9,7 @@ from tkinter import filedialog as fd
 def read_xrdml(file):
     """
     Takes a file path to an xrdml-file as argument and returns a dict with 
-    2-theta as keys and intensity counts as values
+    2-theta as keys and intensity counts as values.
     """
     if not os.path.splitext(file)[1] == '.xrdml':
         raise TypeError('The file is not an xrdml file.')
@@ -37,6 +37,10 @@ def read_xrdml(file):
     return {'2-Theta': tt, 'Intensities': intensities}
 
 def xrdml2csv(f):
+    """
+    Takes a file, converts it to an xrdml dict and then exports it as a csv
+    file.
+    """
     if not os.path.exists(f):
         raise FileNotFoundError
     
