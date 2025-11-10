@@ -2,6 +2,7 @@ import os
 import hashlib
 import pathlib
 import sys
+import re
 from collections import defaultdict
 
 def get_file_hash(filepath):
@@ -16,6 +17,12 @@ def get_file_hash(filepath):
     except OSError as e:
         print(f"Could not read {filepath}: {e}", file=sys.stderr)
         return None
+
+def has_duplicate_pattern(filepath):
+    """Check if filename contains '(n)' pattern before extension, where n is an integer."""
+    stem = filepath.stem  # filename without extension
+    # Match pattern like "filename (1)" or "filename (23)"
+    return bool(re.search(r'\(\d+\)$', stem))
 
 def find_duplicates(directory="."):
     """Finds duplicate files in a given directory."""
@@ -57,9 +64,12 @@ def find_duplicates(directory="."):
         if len(hashed_files) < 2:
             continue
             
-        # We'll keep the first file and mark the rest for removal
-        # The "first" file is just the first one we happened to find
-        keeper, *dupes = hashed_files
+        # Sort files: prioritize keeping files WITHOUT the (n) pattern
+        # Files with (n) pattern should be removed first
+        sorted_files = sorted(hashed_files, key=lambda f: (has_duplicate_pattern(f), f.name))
+        
+        # The first file (without (n) pattern if any exist) is kept
+        keeper, *dupes = sorted_files
         duplicates_map[keeper] = dupes
         
     return duplicates_map
@@ -92,7 +102,7 @@ def main():
     except EOFError:
         user_input = "no" # Default to 'no' if input is piped or interrupted
 
-    if user_input == any('yes', 'ye', 'y', 'yeah', 'yup'):
+    if user_input in ('yes', 'ye', 'y', 'yeah', 'yup'):
         print("\nDeleting files...")
         count = 0
         for dupes in duplicates.values():
