@@ -1,0 +1,4 @@
+.\test\Mg21Zn25_ICSD_CollCode240045.cif: is_in(): incompatible function arguments. The following argument types are supported:
+    1. is_in(self, hkl: collections.abc.Sequence[int]) -> bool
+
+Invoked with types: gemmi.ReciprocalAsu, int, int, int

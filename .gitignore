@@ -1,0 +1,10 @@
+# Build artifacts
+build/
+dist/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Nested local repo copy
+Python-Scripts/

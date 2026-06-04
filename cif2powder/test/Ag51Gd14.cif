@@ -1,0 +1,109 @@
+
+#(C) 2019 by FIZ Karlsruhe - Leibniz Institute for Information Infrastructure.  All rights reserved.
+data_427782-ICSD
+_database_code_ICSD 427782
+_audit_creation_date 2015-02-01
+_chemical_name_systematic 'Silver gadolinium (51/14)'
+_chemical_formula_structural 'Ag51 Gd14'
+_chemical_formula_sum 'Ag51 Gd14'
+_chemical_name_structure_type Ag51Gd14
+_exptl_crystal_density_diffrn 9.9
+_cell_measurement_temperature 293.
+_publ_section_title
+
+;
+The Gd14 Ag51 structure type and its relation to some complex amalgam
+structures
+;
+loop_
+_citation_id
+_citation_journal_full
+_citation_year
+_citation_journal_volume
+_citation_page_first
+_citation_page_last
+_citation_journal_id_ASTM
+primary 'Journal of Alloys and Compounds' 2015 618 326 335 JALCEU
+loop_
+_publ_author_name
+'Tambornino, Frank'
+'Sappl, Jonathan'
+'Hoch, Constantin'
+_cell_length_a 12.6430(18)
+_cell_length_b 12.6430(18)
+_cell_length_c 9.3358(11)
+_cell_angle_alpha 90.
+_cell_angle_beta 90.
+_cell_angle_gamma 120.
+_cell_volume 1292.35
+_cell_formula_units_Z 1
+_symmetry_space_group_name_H-M 'P 6/m'
+_symmetry_Int_Tables_number 175
+_refine_ls_R_factor_all 0.0246
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 '-x+y, -x, -z'
+2 '-y, x-y, -z'
+3 'x, y, -z'
+4 'x-y, x, -z'
+5 'y, -x+y, -z'
+6 '-x, -y, -z'
+7 'x-y, x, z'
+8 'y, -x+y, z'
+9 '-x, -y, z'
+10 '-x+y, -x, z'
+11 '-y, x-y, z'
+12 'x, y, z'
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Ag0+ 0
+Gd0+ 0
+Ag0+ 0
+Gd0+ 0
+Ag0+ 0
+Gd0+ 0
+Ag0+ 0
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_B_iso_or_equiv
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+Ag1 Ag0+ 12 l 0.10451(4) 0.43889(4) 0.33144(5) 0.01183(9) 1 0
+Ag2 Ag0+ 12 l 0.26662(4) 0.07488(4) 0.23686(5) 0.01224(9) 1 0
+Ag3 Ag0+ 12 l 0.49423(4) 0.11557(4) 0.15256(5) 0.01164(9) 1 0
+Ag4 Ag0+ 6 k 0.05884(5) 0.23857(5) 0.5 0.00882(11) 1 0
+Gd1 Gd0+ 6 k 0.46871(4) 0.14014(4) 0.5 0.00932(8) 1 0
+Ag5 Ag0+ 6 j 0.0162(2) 0.13259(15) 0. 0.0260(6) 0.495(6) 0
+Gd2 Gd0+ 6 j 0.11414(4) 0.39036(5) 0. 0.01589(10) 1 0
+Ag6 Ag0+ 4 h 0.3333 0.6667 0.29815(9) 0.01159(14) 1 0
+Gd3 Gd0+ 2 e 0. 0. 0.30708(8) 0.00853(12) 1 0
+Ag7 Ag0+ 2 c 0.3333 0.6667 0. 0.0138(2) 1 0
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_type_symbol
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+Ag1 Ag0+ 0.01219(18) 0.00898(17) 0.01199(19) 0.00355(15) -0.00145(15)
+0.00150(14)
+Ag2 Ag0+ 0.01164(18) 0.01154(18) 0.0140(2) 0.00616(16) 0.00384(16) 0.00162(16)
+Ag3 Ag0+ 0.00913(18) 0.01272(18) 0.0112(2) 0.00404(15) -0.00038(16) 0.00111(16)
+Ag4 Ag0+ 0.0072(2) 0.0089(2) 0.0102(3) 0.0039(2) 0. 0.
+Gd1 Gd0+ 0.00910(16) 0.00931(17) 0.01013(17) 0.00505(13) 0. 0.
+Ag5 Ag0+ 0.0573(13) 0.0159(8) 0.0113(8) 0.0232(8) 0. 0.
+Gd2 Gd0+ 0.01233(18) 0.0276(2) 0.00923(18) 0.01111(18) 0. 0.
+Ag6 Ag0+ 0.00973(18) 0.00973(18) 0.0153(3) 0.00487(9) 0. 0.
+Gd3 Gd0+ 0.00752(16) 0.00752(16) 0.0106(3) 0.00376(8) 0. 0.
+Ag7 Ag0+ 0.0135(3) 0.0135(3) 0.0146(5) 0.00673(14) 0. 0.
+#End of TTdata_427782-ICSD
