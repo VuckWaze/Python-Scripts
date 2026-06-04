@@ -1,0 +1,5 @@
+timeit_cif2powder.py  
+  stdlib:           0.03 s 
+  numpy:            0.63 s
+  pymatgen_core:    6.04 s 
+  pymatgen_xrd:     0.62 s

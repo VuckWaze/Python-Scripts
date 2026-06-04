@@ -1,0 +1,1 @@
+pyinstaller --onefile --noconsole --icon=icon.png --upx-dir="C:\Users\mita3616\AppData\Local\upx-5.0.1-win64\upx.exe" --name="EMSA-Cruncher" "./src/main.py"

@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\SystemFileAssociations\.cif\shell\SimulatePXRD]
+@="Simulate PXRD pattern"
+"Icon"="%USERPROFILE%\\AppData\\Local\\cif2powder\\cif2powder.exe,0"
+
+[HKEY_CURRENT_USER\Software\Classes\SystemFileAssociations\.cif\shell\SimulatePXRD\command]
+@="\"%USERPROFILE%\\AppData\\Local\\cif2powder\\cif2powder.exe\" \"%1\""
